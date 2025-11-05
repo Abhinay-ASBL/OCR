@@ -1,0 +1,22 @@
+# Core dependencies - Moondream Station
+moondream-station>=0.1.0
+pillow>=10.0.0
+pdf2image>=1.16.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# GUI (Gradio)
+gradio>=4.0.0
+
+# API (FastAPI)
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# HTTP client for Station communication
+requests>=2.31.0

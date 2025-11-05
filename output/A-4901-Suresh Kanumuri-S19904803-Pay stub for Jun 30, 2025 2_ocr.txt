@@ -1,0 +1,68 @@
+============================================================
+OCR Results - Generated: 2025-11-04T18:02:48.237665
+Model: Moondream Station
+Input: C:\Users\ASBL\OneDrive - Ashoka Builders India Pvt Ltd\Projects\moondream-ocr\temp\page_1.jpg
+============================================================
+
+==================================================
+Page 1
+==================================================
+Earnings Statement
+
+Period Starting: 05/01/2025
+Period Ending: 05/31/2025
+Pay Date: 06/30/2025
+
+Suresh Kanumuri
+4141 Frisco Green Ave
+Apt 261
+Frisco, TX 75034-2308
+
+TECHORBIT INC
+1300 W Walnut Hill Ln Ste 260
+Irving, TX 75038
+
+Taxable Filing Status: Single
+Exemptions/Allowances:
+Federal: Std W/H Table
+State: 0
+Local: 0
+Social Security Number: XXX-XX-XXXX
+
+| Earnings | rate | hours/units | this period | year to date |
+|----------|-------|--------------|--------------|--------------|
+| Regular Bonus | 0.00 | 0.00 | 10416.00 | 62496.00 |
+| Gross Pay | 0.00 |  | $10,416.00 | 72496.00 |
+
+| Statutory Deductions | this period | year to date |
+|----------------------|--------------|--------------|
+| Federal Income | -1508.96 | 10592.24 |
+| Social Security | -621.30 | 4356.74 |
+| Medicare | -145.31 | 1018.92 |
+
+| Voluntary Deductions | this period | year to date |
+|----------------------|--------------|--------------|
+| Health Insurance | -395.00 | 2226.00 |
+| Loan Recovery | 0.00 | 8500.00 |
+
+Net Pay: $7,745.43
+
+Deposits account number: XXXXXXXX4177
+Transfers/ABA: XXXXXXXXX
+Amount: 7745.43
+
+Important Notes:
+Basis of pay: Salaried
+
+Your federal taxable wages this period are $10,021.00
+* Excluded from Federal taxable wages
+
+Pay Date: 06/30/2025
+
+Deposited to the account: XXXXXXXX
+Checking Direct Deposit: XXXXXXXXX
+
+Suresh Kanumuri
+4141 Frisco Green Ave
+Apt 261
+Frisco, TX 75034-2308

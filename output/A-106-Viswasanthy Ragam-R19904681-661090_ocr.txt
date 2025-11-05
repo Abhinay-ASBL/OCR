@@ -1,0 +1,38 @@
+============================================================
+OCR Results - Generated: 2025-11-04T17:28:31.804377
+Model: Moondream Station
+Input: C:\Users\ASBL\OneDrive - Ashoka Builders India Pvt Ltd\Projects\moondream-ocr\temp\page_1.jpg
+============================================================
+
+==================================================
+Page 1
+==================================================
+ADHOC SALARY PENDING AMENDMENT TO CBOSR-79
+
+Staff No: 661090
+Name: Ms MUPPARISETTY VISWASANTHY,
+Branch: Msme Sulabh Rangareddy
+Designation: Manager
+PRAN No: 110064428271
+
+| Earnings          | Amount    | Adjustment | YTD       | Deduction       | Amount    | Adjustment | YTD       | CR-Branch |
+|-------------------|-----------|-------------|-----------|-----------------|-----------|-------------|-----------|-----------|
+| Basic HRA        | 88,600.00 | 0.00        | 1,77,200.00 | 14,073.00       | 28,193.00 | 19          |
+| D.A CCA          | 17,693.42 | 0.00        | 36,476.62  | 48.62           | 97.23     | 19          |
+| Special Allowance | 30,081.04 | 0.00        | 60,470.48  | 8,333.00        | 16,666.00 | 171000469777 |
+| Learning Allowance | 1,019.75 | 0.00        | 2,049.94   | 3,097.00        | 6,194.00  | 171000159891 |
+
+| Gross Earnings    | Rs.       |             |           |                 | Rs.       |             |           |
+|-------------------|-----------|-------------|-----------|-----------------|-----------|-------------|-----------|
+| Net Income        | Rs.       | 1,52,984.21  | 75,740.25 | Gross Deductions | Rs.       | 77,243.96   |           |
+
+This salary slip does not include Adjustment/Payments/Deduction made outside salary
+
+Other details: Provisional
+
+Projected Income for Current Financial Year: 2052813.59
+Projected TDS on taxable income: 168915
+TDS payable for remaining months: 140722
+
+Last drawn increment date: 01-JUN-2024
+LFC Block end date: 25-MAY-2026
